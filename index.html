@@ -1,0 +1,326 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>天长市源华橡塑制品厂 | 全品类服装衣架选型与90T-1000T精密注塑定制</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+  <!-- Sticky Navigation -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="#top" class="brand-link">
+        <img src="assets/products/logo_yuanhua.png" alt="源华橡塑" />
+        <div>
+          <div class="brand-title" data-i18n="brandTitle">源华橡塑</div>
+          <div class="brand-sub" data-i18n="brandSub">YUANHUA PLASTICS · EST. 2005</div>
+        </div>
+      </a>
+
+      <nav class="main-nav" id="mainNav">
+        <a href="#catalog" data-i18n="navCatalog">衣架选型 (35系)</a>
+        <a href="#oem" data-i18n="navOem">品牌定制工艺</a>
+        <a href="#archive" data-i18n="navArchive">200+模具总库</a>
+        <a href="#molding" data-i18n="navMolding">日用垃圾桶注塑</a>
+        <a href="#factory" data-i18n="navFactory">智造与品控</a>
+        <a href="#rfq" data-i18n="navRfq">在线索样询价</a>
+      </nav>
+
+      <div class="header-actions">
+        <button class="btn-cart-top" onclick="location.hash='#rfq'">
+          <span data-i18n="cartBtn">选样单</span>
+          <span class="cart-badge" id="cartCount">3</span>
+        </button>
+        <button class="btn-lang" id="langBtn" data-i18n="langSwitch">EN</button>
+        <a class="btn-primary" href="源华衣架产品选型手册_全品类升级版.pdf" download data-i18n="pdfBtn">选型册 PDF</a>
+        <button class="mobile-toggle" id="mobileToggle" aria-label="Menu">☰</button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Showstopping Light-Architectural Hero Section -->
+  <section class="hero" id="top">
+    <div class="container">
+      <div class="hero-grid">
+        <div>
+          <div class="live-pill">
+            <span class="pulse-dot"></span>
+            <span data-i18n="eyebrow">20年源头衣架注塑工厂 · 200+ 现成公模免开模费 · 3–5天快速出样</span>
+          </div>
+          <h1>
+            <span data-i18n="heroLine1">全品类服装衣架源头智造</span>
+            <span class="accent-line" data-i18n="heroLine2">让每一件成衣，挂出品牌高级感</span>
+          </h1>
+          <p class="hero-lead" data-i18n="heroLead">从高透水晶商超架、立体护肩西装架、金属滑动裤夹到多层促销套装架，一站式配齐服装全店陈列与整柜挂装出口（GOH）。支持 GRS 再生环保料、100% 无金属过检针及品牌专属 Logo 定制。</p>
+
+          <div class="hero-ctas">
+            <a href="#catalog" class="btn-primary" data-i18n="ctaExplore">立即选型 · 浏览 35 大主力系列 ↓</a>
+            <a href="#rfq" class="btn-ghost" data-i18n="ctaSample">填写在线索样单</a>
+            <a href="源华衣架产品选型手册_全品类升级版.pdf" download class="btn-ghost" data-i18n="ctaPdf">下载 22 页图册 PDF</a>
+          </div>
+
+          <div class="hero-kpis">
+            <div class="hk-item"><strong data-i18n="s3Num">200+ 款</strong><span data-i18n="s3Lbl">现成衣架与配件公模</span></div>
+            <div class="hk-item"><strong data-i18n="s4Num">90–1000 T</strong><span data-i18n="s4Lbl">12台海天等注塑机群</span></div>
+            <div class="hk-item"><strong data-i18n="s2Num">6,150 m²</strong><span data-i18n="s2Lbl">天长自有标准化厂房</span></div>
+            <div class="hk-item"><strong data-i18n="s5Num">3–5 天</strong><span data-i18n="s5Lbl">改色/定制铭牌打样</span></div>
+          </div>
+        </div>
+
+        <!-- Interactive Flagship Hanger Spotlight Stage -->
+        <div class="spotlight-shell" id="heroSpotlight">
+          <div class="spotlight-stage pearl" id="spotStage">
+            <div class="spot-top-tags">
+              <span class="spot-pill-main" id="spotBadge">旗舰主推</span>
+              <span class="spot-pill-spec" id="spotSpec">42–50 cm · 静态承重 ≥12 kg</span>
+            </div>
+            <img class="spotlight-img" id="spotImg" src="assets/products/suit_broad_ctp43.png" alt="Flagship Hanger" />
+            <div class="spot-bar">
+              <div>
+                <div class="spot-bar-title" id="spotTitle">立体宽肩带防滑横杆西装架 · YH-C430</div>
+                <div class="spot-bar-sub" id="spotSub">48–55mm 人体工学宽肩防起包 · 360° 加粗电镀钩</div>
+              </div>
+              <button type="button" class="spot-bar-btn" id="spotActionBtn">查看参数 →</button>
+            </div>
+          </div>
+          <div class="spot-thumbs" id="spotThumbs"></div>
+        </div>
+      </div>
+
+      <!-- 9-Category Visual Quick-Jump Ribbon right on the first screen! -->
+      <div class="cat-ribbon-wrap">
+        <div class="cat-ribbon-head">
+          <span data-i18n="ribbonTitle">▼ 按服装品类一键直达选型（点击任意分类自动筛选）</span>
+          <span data-i18n="ribbonHint">9 大系列 · 100+ 细分尺码现货模具</span>
+        </div>
+        <div class="cat-ribbon" id="catRibbon"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 01 Hanger Catalog Selector -->
+  <section class="section" id="catalog">
+    <div class="container">
+      <div class="sec-head">
+        <div>
+          <div class="sec-kicker" data-i18n="catKicker">01 / GARMENT HANGER SELECTOR</div>
+          <h2 class="sec-title" data-i18n="catTitle">全品类衣架选型中心（9 大系列 · 100+ 细分规格）</h2>
+          <p class="sec-desc" data-i18n="catDesc">点击卡片可查看实拍细节与完整尺寸克重表；看中款式可一键加入「选样单」批量发起索样或询价。</p>
+        </div>
+      </div>
+
+      <div class="filter-panel">
+        <div class="cat-tabs" id="catTabs"></div>
+        <div class="sub-filters">
+          <div class="tag-pills" id="tagPills"></div>
+          <div class="search-box">
+            <span class="search-icon">🔍</span>
+            <input type="text" id="searchInput" placeholder="搜索型号、老款号或用途..." />
+          </div>
+        </div>
+      </div>
+
+      <div class="product-grid" id="productGrid"></div>
+    </div>
+  </section>
+
+  <!-- 02 OEM Branding Craftsmanship -->
+  <section class="section section-alt" id="oem">
+    <div class="container">
+      <div class="sec-head">
+        <div>
+          <div class="sec-kicker" data-i18n="oemKicker">02 / OEM &amp; ODM BRANDING CRAFTSMANSHIP</div>
+          <h2 class="sec-title" data-i18n="oemTitle">国际品牌代工四大定制工艺实拍</h2>
+          <p class="sec-desc" data-i18n="oemDesc">无论是大批量零油墨模具凹凸浮雕，还是小批量低成本独立卡扣铭牌，均可按服装品牌 VI 精准落地。</p>
+        </div>
+      </div>
+      <div class="oem-showcase-grid" id="oemGrid"></div>
+    </div>
+  </section>
+
+  <!-- 03 200+ Mold Archive -->
+  <section class="section" id="archive">
+    <div class="container">
+      <div class="sec-head">
+        <div>
+          <div class="sec-kicker" data-i18n="archKicker">03 / 200+ CLASSIC MOLD TOOLING ARCHIVE</div>
+          <h2 class="sec-title" data-i18n="archTitle">源华 200+ 常规模具速查档案库（001–236 号）</h2>
+          <p class="sec-desc" data-i18n="archDesc">除上方精讲的主力系列外，历史档案库中的 200+ 款成熟公模均可直接报款号调模生产或改色打样。</p>
+        </div>
+      </div>
+      <div class="prefix-bar" data-i18n-html="prefixGuide"></div>
+      <div class="archive-grid" id="archiveGrid"></div>
+    </div>
+  </section>
+
+  <!-- 04 Custom Waste Bin Molding -->
+  <section class="section section-alt" id="molding">
+    <div class="container">
+      <div class="sec-head">
+        <div>
+          <div class="sec-kicker" data-i18n="moldKicker">04 / HOUSEHOLD &amp; COMMERCIAL WASTE BIN MOLDING</div>
+          <h2 class="sec-title" data-i18n="moldTitle">日用收纳与分类垃圾桶注塑配套系列</h2>
+          <p class="sec-desc" data-i18n="moldDesc">依托 160T–1000T 中大型海天注塑机群锁模能力，同步承接各容量规格日用及商用塑料垃圾桶来样定制与规模化量产。</p>
+        </div>
+      </div>
+      <div class="molding-grid" id="moldingGrid"></div>
+    </div>
+  </section>
+
+  <!-- 05 Factory & QC Assurance -->
+  <section class="section" id="factory">
+    <div class="container">
+      <div class="sec-head">
+        <div>
+          <div class="sec-kicker" data-i18n="facKicker">05 / PRODUCTION CAPACITY &amp; QUALITY ASSURANCE</div>
+          <h2 class="sec-title" data-i18n="facTitle">生产设备矩阵与四重出厂品控标准</h2>
+          <p class="sec-desc" data-i18n="facDesc">从原料环保配比、首件拉力/夹持力实测到整柜出口防压包装，确保每一批大货尺寸与色差稳定。</p>
+        </div>
+      </div>
+
+      <div class="qc-grid">
+        <div class="qc-card"><div class="qc-val" data-i18n="qc1Val">≥ 8–15 kg</div><h4 data-i18n="qc1T">挂钩抗拉与低温防摔</h4><p data-i18n="qc1D"></p></div>
+        <div class="qc-card"><div class="qc-val" data-i18n="qc2Val">22.2 / 43.7 N</div><h4 data-i18n="qc2T">弹簧夹持力分级测试</h4><p data-i18n="qc2D"></p></div>
+        <div class="qc-card"><div class="qc-val" data-i18n="qc3Val">100% 过检针</div><h4 data-i18n="qc3T">零金属检针流水线合规</h4><p data-i18n="qc3D"></p></div>
+        <div class="qc-card"><div class="qc-val" data-i18n="qc4Val">30%–100%</div><h4 data-i18n="qc4T">GRS 再生料与专色管控</h4><p data-i18n="qc4D"></p></div>
+      </div>
+
+      <div class="factory-split">
+        <div class="table-card">
+          <h3 data-i18n="pressTitle">12 台精密注塑设备清单（实时在产配置）</h3>
+          <table class="press-table">
+            <thead><tr><th data-i18n="thTon">锁模吨位</th><th data-i18n="thQty">数量</th><th data-i18n="thBrand">品牌</th><th data-i18n="thUse">主力生产范围</th></tr></thead>
+            <tbody id="pressBody"></tbody>
+          </table>
+        </div>
+
+        <div class="gallery-card">
+          <img id="galMain" class="gal-main" src="assets/factory/workshop_presses.jpg" alt="源华注塑车间" />
+          <div class="gal-thumbs">
+            <img src="assets/factory/workshop_presses.jpg" class="active" alt="注塑车间" />
+            <img src="assets/factory/factory_exterior.jpg" alt="源华厂区" />
+            <img src="assets/factory/showroom_1.jpg" alt="样品室1" />
+            <img src="assets/factory/showroom_2.jpg" alt="样品室2" />
+            <img src="assets/factory/showroom_3.jpg" alt="样品室3" />
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 06 Light-Theme Online Sample Request & Direct Contact -->
+  <section class="rfq-section" id="rfq">
+    <div class="container rfq-grid">
+      <div class="rfq-box">
+        <span class="rfq-kicker-badge" data-i18n="rfqKicker">06 / ONLINE SAMPLE REQUEST &amp; RFQ</span>
+        <h2 style="font-size:26px;font-weight:900;margin-bottom:6px;color:var(--ink-950);" data-i18n="rfqTitle">在线选样清单与快速询价</h2>
+        <p style="font-size:13.5px;color:var(--slate-700);margin-bottom:18px;" data-i18n="rfqDesc"></p>
+
+        <div class="form-group">
+          <label data-i18n="lblSelected">已选索样型号</label>
+          <div class="selected-pills" id="selectedPills"></div>
+        </div>
+
+        <div class="form-group">
+          <label data-i18n="lblCustomCode">补充其他老画册款号或服装平铺尺寸（选填）</label>
+          <input type="text" id="rfqCustom" placeholder="例如：老画册 228-17&quot; 西装架..." />
+        </div>
+
+        <!-- User-requested free-text Color input + Qty -->
+        <div class="form-row">
+          <div class="form-group">
+            <label data-i18n="lblColor">衣架颜色需求（自行填写颜色或色号）</label>
+            <input type="text" id="rfqColor" placeholder="例如：常规黑、纯白、高透透明、或潘通色号..." />
+          </div>
+          <div class="form-group">
+            <label data-i18n="lblQty">预计单批采购数量</label>
+            <input type="text" id="rfqQty" placeholder="5,000 / 20,000 / 100,000 pcs" />
+          </div>
+        </div>
+
+        <!-- User-requested Binary Yes/No toggles for Logo & Size Clips -->
+        <div class="form-row">
+          <div class="form-group">
+            <label data-i18n="lblLogoNeed">是否需要加印品牌 Logo</label>
+            <div class="binary-group" id="logoToggleGroup">
+              <button type="button" class="bin-opt active" data-val="yes" data-i18n="optYes">是</button>
+              <button type="button" class="bin-opt" data-val="no" data-i18n="optNo">否</button>
+            </div>
+          </div>
+          <div class="form-group">
+            <label data-i18n="lblClipNeed">是否需要配套尺码夹</label>
+            <div class="binary-group" id="clipToggleGroup">
+              <button type="button" class="bin-opt active" data-val="yes" data-i18n="optYes">是</button>
+              <button type="button" class="bin-opt" data-val="no" data-i18n="optNo">否</button>
+            </div>
+          </div>
+        </div>
+
+        <div class="form-row">
+          <div class="form-group">
+            <label data-i18n="lblCompany">您的公司 / 品牌名称</label>
+            <input type="text" id="rfqCompany" />
+          </div>
+          <div class="form-group">
+            <label data-i18n="lblContact">联系人与电话 / 微信</label>
+            <input type="text" id="rfqContact" />
+          </div>
+        </div>
+
+        <div class="rfq-btns">
+          <button type="button" class="btn-primary" id="btnCopyRfq" style="padding:12px 22px;font-size:14px;" data-i18n="btnCopyRfq">一键复制微信/邮件询样单</button>
+          <button type="button" class="btn-ghost" id="btnEmailRfq" data-i18n="btnEmailRfq">直接唤起邮件发送询盘</button>
+        </div>
+      </div>
+
+      <div class="contact-info-card">
+        <h3 data-i18n="contactTitle">天长市源华橡塑制品厂</h3>
+        <p style="color:var(--brand-600);font-size:13.5px;font-weight:700;" data-i18n="contactSub">Tianchang Yuanhua Rubber &amp; Plastic Products Factory</p>
+
+        <div class="contact-list">
+          <div class="c-item">
+            <small data-i18n="cPersonLbl">业务直线 / 微信同号</small>
+            <a href="tel:+8618955092888" data-i18n="cPersonVal">李定军 (厂长) · +86 189 5509 2888</a>
+          </div>
+          <div class="c-item">
+            <small data-i18n="cEmailLbl">外贸与内销询盘邮箱</small>
+            <div><a href="mailto:lirun2749960400@gmail.com">lirun2749960400@gmail.com</a></div>
+            <div style="margin-top:4px;"><a href="mailto:2749960400@qq.com">2749960400@qq.com</a></div>
+          </div>
+          <div class="c-item">
+            <small data-i18n="cTelLbl">座机与传真</small>
+            <strong data-i18n="cTelVal">电话：0550-7911777  |  传真：0550-7911999</strong>
+          </div>
+          <div class="c-item">
+            <small data-i18n="cAddrLbl">工厂地址</small>
+            <strong style="display:block;margin-bottom:10px;" data-i18n="cAddrVal">安徽省天长市永丰工业园创业路 2 号（邮编 239300）</strong>
+            <button type="button" class="btn-ghost" id="btnCopyAddr" style="padding:6px 14px;font-size:12.5px;" data-i18n="btnCopyAddr">复制工厂地址</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <span data-i18n="footerCopy">© 天长市源华橡塑制品厂 · 专注服装衣架全品类研发与 90T–1000T 注塑加工</span>
+      <a href="源华衣架产品选型手册_全品类升级版.pdf" download>⬇ 源华衣架产品选型手册_全品类升级版.pdf (22 Pages)</a>
+    </div>
+  </footer>
+
+  <!-- Detail / Lightbox Modal -->
+  <div class="modal-backdrop" id="modalBackdrop">
+    <div class="modal-card">
+      <button class="modal-close" onclick="YH_closeModal()">✕</button>
+      <div id="modalContent"></div>
+    </div>
+  </div>
+
+  <div class="toast" id="toast"></div>
+
+  <script src="catalog-data.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
